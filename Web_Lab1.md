@@ -28,7 +28,7 @@ The multilevel responsive webpage contains the home page, individual pages for c
 
 
 The index.html of the shopZone application below:
-![homepage](https://github.com/charankottapalliCK/Web_CS559_ICP/blob/master/Lab_Assignment_1/documentation/homepage.PNG)
+![homepage](https://github.com/shankarpentyala07/WebMobileProgramming/blob/master/Labs/Lab1/Documentation/index1.JPG)
  
 Used the carousel for the homepage. the code screenshot follows
 ![carousel_code](https://github.com/charankottapalliCK/Web_CS559_ICP/blob/master/Lab_Assignment_1/documentation/carosel.PNG) 	
@@ -50,14 +50,14 @@ The above login page is designed using the following code:
 	The E-commerce starts the session after giving the credentials:
 
 The code which implemented the initiation of session is designed in JavaScript: 
-When the login details are unsuccessful then an error is thrown
-![login_error](https://github.com/charankottapalliCK/Web_CS559_ICP/blob/master/Lab_Assignment_1/documentation/login_invalid.PNG)
+Login Page
+![login_error](https://github.com/shankarpentyala07/WebMobileProgramming/blob/master/Labs/Lab1/Documentation/signedin.JPG)
 
 The Men’s dresses can be viewed in separate page, is navigated by clicking one of the options in Men’s drop down.
-![men_dresses](https://github.com/charankottapalliCK/Web_CS559_ICP/blob/master/Lab_Assignment_1/documentation/find_clothes.PNG)
+![men_dresses](https://github.com/shankarpentyala07/WebMobileProgramming/blob/master/Labs/Lab1/Documentation/mensshop.JPG)
  
 This page is responsive
-![dresses_responsive](https://github.com/charankottapalliCK/Web_CS559_ICP/blob/master/Lab_Assignment_1/documentation/find_clothes_responsive.PNG)
+![dresses_responsive](https://github.com/shankarpentyala07/WebMobileProgramming/blob/master/Labs/Lab1/Documentation/screencompatible.JPG)
 
 
 The Men’s wear webpage is designed using the following code:
@@ -65,7 +65,7 @@ The Men’s wear webpage is designed using the following code:
  
 
 The previously made orders are seen in My Orders page.
-![orders](https://github.com/charankottapalliCK/Web_CS559_ICP/blob/master/Lab_Assignment_1/documentation/orders.PNG)
+![orders](https://github.com/shankarpentyala07/WebMobileProgramming/blob/master/Labs/Lab1/Documentation/placeorder.JPG)
  
 
 The E-commerce multi webpage application designed is Responsive web application. Responsive web page aligns its contents to the device width as the screen size is varied.
