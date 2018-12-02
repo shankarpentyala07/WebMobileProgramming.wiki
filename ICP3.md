@@ -10,7 +10,7 @@
 
 ![2](https://github.com/shankarpentyala07/WebMobileProgramming/blob/master/ICPs/ICP3/Documentation/Capture2.JPG)
 
-### Getting Colors added in Favorite Color
+### Getting Colors added in Favorites
 
 ![3](https://github.com/shankarpentyala07/WebMobileProgramming/blob/master/ICPs/ICP3/Documentation/Capture3.JPG)
 
