@@ -11,10 +11,7 @@ Multi-Page Responsive Website: e-commerce web application
 
 # Introduction
 	 E-commerce web application is an online platform to buy and sell goods or services by various sellers through an online platform. The customers of the website can browse through the ecommerce web application and buy the required services by paying online.
-Amazon is a well-known ecommerce application in a large scale.
-Objective
-	Create a Web application with a home page, login and guest user, products and product details page, with orders that have been made recently. All these webpages are static pages with a little use of dynamic functionality.
-Description of Work
+
 	I have started the application with index.html page where a carousel is used to show the various insights of the app. Since the navigation header should be appeared in every other html page of the html, I have separately taken the navigation header and included a jquery script to call it in a <div> element. The login details of a specified user is taken and validation is done accordingly. The product details are shown in a row wise pattern with three columns of the product details and the responsiveness of the application is attained using the bootstrap framework.
 I have used these below technologies for the design.
 •	HTML5
@@ -73,4 +70,4 @@ The E-commerce multi webpage application designed is Responsive web application.
 
 # Conclusion
 	
-The E-commerce web application developed is having multiple pages for login user, Men’s & Women’s apparel and accessories pages. As the project is meant to understand the basic concepts of HTML, CSS, Bootstrap, Javascript, only static web pages are created. There is a lot of room for development when there is concept of database. The login data can be stored and retrieved from the databases of the logged in and sign up users in the real time. Further improvement can be done to make a full fledge dynamic application that can render product details, placing orders.
+The E-commerce web application developed is having multiple pages for login user, Men’s & Women’s apparel and accessories pages.only static web pages are created.Further improvement can be done to make a full fledge dynamic application that can render product details, placing orders.
