@@ -6,3 +6,17 @@ Develop a Tic-Tac-Toe game with Angular JSSteps:
 
 3. Create recursive method(function)to fill the blocks until any of the players wins the game
 ```
+### Welcome Page for an empty board of 4 * 4
+
+![1](https://github.com/shankarpentyala07/WebMobileProgramming/blob/master/Labs/Lab2/Documentation/tictactoe1.JPG)
+
+### Taking turns playing the game
+
+![2](https://github.com/shankarpentyala07/WebMobileProgramming/blob/master/Labs/Lab2/Documentation/Tictactoe2.JPG)
+
+### Draw Situation
+![3](https://github.com/shankarpentyala07/WebMobileProgramming/blob/master/Labs/Lab2/Documentation/tictactoedraw.JPG)
+
+### Winning Case
+![4](https://github.com/shankarpentyala07/WebMobileProgramming/blob/master/Labs/Lab2/Documentation/tictactoewon.JPG)
+
