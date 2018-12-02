@@ -40,7 +40,7 @@ The navigation header should be visible in every other Html page of the website,
  ![jquery_include](https://github.com/charankottapalliCK/Web_CS559_ICP/blob/master/Lab_Assignment_1/documentation/jquery.PNG)
 
 	The consumer can sign-in the by clicking the login button, which is at right top.
-![login_success](https://github.com/charankottapalliCK/Web_CS559_ICP/blob/master/Lab_Assignment_1/documentation/login_success.PNG)
+![login_success](https://github.com/shankarpentyala07/WebMobileProgramming/blob/master/Labs/Lab1/Documentation/signedin.JPG)
  
 
 The above login page is designed using the following code:
