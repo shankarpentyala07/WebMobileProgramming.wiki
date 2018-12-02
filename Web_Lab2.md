@@ -10,7 +10,7 @@ Develop a Tic-Tac-Toe game with Angular JSSteps:
 
 ![1](https://github.com/shankarpentyala07/WebMobileProgramming/blob/master/Labs/Lab2/Documentation/tictactoe1.JPG)
 
-### Taking turns playing the game
+### Taking turns to play the game
 
 ![2](https://github.com/shankarpentyala07/WebMobileProgramming/blob/master/Labs/Lab2/Documentation/Tictactoe2.JPG)
 
@@ -19,4 +19,14 @@ Develop a Tic-Tac-Toe game with Angular JSSteps:
 
 ### Winning Case
 ![4](https://github.com/shankarpentyala07/WebMobileProgramming/blob/master/Labs/Lab2/Documentation/tictactoewon.JPG)
+
+```
+2. Video Search (using YouTube API)
+ Create an application which will display the desired videos based on the keywords entered by the user in the search tab (Hint: Youtube API)
+
+```
+
+### Youtube App Welcome Page
+
+![5](https://github.com/shankarpentyala07/WebMobileProgramming/blob/master/Labs/Lab2/Documentation/tictactoewon.JPG)
 
